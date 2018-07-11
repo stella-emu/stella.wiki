@@ -7,7 +7,7 @@ The Retron 77 is a retrogaming VCS clone released by [Hyperkin](https://www.hype
 The R77 contains the following hardware
 
  * Allwinner H3 quad core ARM SOC (clocked at 1GHz in the stock firmware)
- * 128GB RAM
+ * 128MB RAM
  * A Weltrend WT51F104S MCUs that drives the cartridge dumper (connected via UART)
  * Another WT51F104S that drives the front panel with the joystick ports (connected via I2C)
  * SD card slot
