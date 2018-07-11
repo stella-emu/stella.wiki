@@ -37,7 +37,7 @@ Both an image of the included SD card and a tarball of the source and developmen
  * Glibc
  * Stella 3.7.5
 
-and several more support libraries.
+and several more support libraries. Apart from the dumper and the UI, all components are open source software.
 
 ## Components
 
