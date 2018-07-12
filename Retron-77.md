@@ -148,4 +148,4 @@ As mentioned above, one needs to be quite familiar with Linux development to att
 
 As well, while not absolutely necessary, it would be much easier if you could connect to the system while it is running, to inspect it at runtime.  For this, you will need a [Serial convertor module](https://www.amazon.ca/gp/product/B072K3Z3TL/ref=oh_aui_detailpage_o01_s01?ie=UTF8&psc=1) to connect to a serial debugger port on the system.  More information will follow on how to connect this device once I have one myself.
 
-Finally, while some members of the Stella Team may be able to direct you, answer general questions, etc, our time is limited, and dedicate to actually working on and improving Stella 5 (and beyond).  If you decide to take on this project, please consider the work involved and level of experience required.
+Finally, while some members of the Stella Team may be able to direct you, answer general questions, etc, our time is limited, and dedicated to actually working on and improving Stella 5 (and beyond).  If you decide to take on this project, please consider the amount of work involved and level of experience required.
